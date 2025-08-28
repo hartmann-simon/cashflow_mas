@@ -1,0 +1,199 @@
+{
+    "financial_kpis": [
+        {
+            "kpi_id": "DSO",
+            "name": "Days Sales Outstanding",
+            "description": "Measures the average number of days it takes for a company to collect payment from its customers after a sale has been made. It is a critical indicator of the efficiency of accounts receivable management and the effectiveness of credit policies. A lower DSO is highly desirable as it means the company is converting its sales into cash more quickly, which directly and significantly improves cash flow. A high DSO can signal issues with the collections process, overly lenient credit terms, or a customer base with financial difficulties.",
+            "formula": "(Accounts Receivable / Total Credit Sales) * Number of Days in Period",
+            "unit": "Days",
+            "goal_impact": {
+                "Increase Cash Flow": "Strongly Positive. Decreasing DSO directly accelerates cash inflows, providing one of the most effective ways to boost short-term cash flow.",
+                "Improve Liquidity": "Strongly Positive. Faster collections provide more cash on hand to meet short-term obligations.",
+                "Reduce Bad Debt": "Positive. Proactive management to lower DSO often involves identifying and addressing potential bad debts earlier in the process."
+            },
+            "agent_relevance": [
+                "Dunning Agent",
+                "Collections Agent",
+                "Credit Policy Agent",
+                "Dispute Resolution Agent"
+            ],
+            "levers": [
+                "Increase dunning frequency",
+                "Adjust dunning communication tone (e.g., polite, firm, harsh)",
+                "Shorten payment terms for new customers",
+                "Resolve payment disputes faster"
+            ]
+        },
+        {
+            "kpi_id": "DPO",
+            "name": "Days Payable Outstanding",
+            "description": "Measures the average number of days it takes for a company to pay its own bills and invoices to its suppliers, creditors, or vendors. A higher DPO is often strategically desirable as it means the company is holding onto its cash for a longer period, effectively using its suppliers' money as a source of interest-free financing.",
+            "formula": "(Accounts Payable / Cost of Goods Sold) * Number of Days in Period",
+            "unit": "Days",
+            "goal_impact": {
+                "Increase Cash Flow": "Strongly Positive. Increasing DPO (i.e., paying suppliers more slowly) keeps cash within the company for a longer period, directly improving cash flow. This must be balanced with maintaining good supplier relationships."
+            },
+            "agent_relevance": [
+                "Accounts Payable Agent",
+                "Procurement Agent"
+            ],
+            "levers": [
+                "Negotiate longer payment terms with suppliers",
+                "Adjust the timing of payment runs to align with due dates",
+                "Standardize supplier onboarding with favorable payment terms"
+            ]
+        },
+        {
+            "kpi_id": "CCC",
+            "name": "Cash Conversion Cycle",
+            "description": "Measures the number of days it takes for a company to convert its investments in inventory and other resources into cash flows from sales. It is a holistic metric that shows how long cash is tied up in the operating cycle.",
+            "formula": "DSO + DIO - DPO",
+            "unit": "Days",
+            "goal_impact": {
+                "Increase Cash Flow": "Very Strongly Positive. Optimizing the CCC is a direct strategy for maximizing cash availability. Every day reduced from the CCC frees up cash."
+            },
+            "agent_relevance": [
+                "Dunning Agent",
+                "Accounts Payable Agent",
+                "Inventory Agent"
+            ],
+            "levers": [
+                "All levers associated with DSO (reducing it)",
+                "All levers associated with DPO (increasing it)",
+                "All levers associated with DIO (reducing it, e.g., better inventory management)"
+            ]
+        },
+        {
+            "kpi_id": "DRCT",
+            "name": "Dispute Resolution Cycle Time",
+            "description": "Measures the average number of days from when an invoice is flagged as 'in dispute' to when the dispute is fully resolved and the invoice is cleared for payment. This KPI is a direct measure of how long cash is 'frozen' due to operational issues. Reducing DRCT is a key driver for improving DSO.",
+            "formula": "(Sum of Days from Dispute Start to Resolution) / (Number of Resolved Disputes)",
+            "unit": "Days",
+            "goal_impact": {
+                "Increase Cash Flow": "Strongly Positive. Decreasing DRCT unfreezes cash faster, making it a key leading indicator for improving DSO and overall cash flow.",
+                "Improve Customer Satisfaction": "Positive. Resolving customer problems quickly improves relationships and willingness to pay on time in the future."
+            },
+            "agent_relevance": [
+                "Dispute Resolution Agent"
+            ],
+            "levers": [
+                "Automate dispute triage and categorization",
+                "Prioritize dispute resolution by invoice value",
+                "Establish clear, automated resolution paths for common issues",
+                "Improve internal communication between sales, finance, and logistics"
+            ]
+        },
+        {
+            "kpi_id": "DISPUTE_BACKLOG_VALUE",
+            "name": "Dispute Backlog Value",
+            "description": "Measures the total dollar value of all invoices that are currently in an active dispute status. This KPI represents the total amount of cash that is currently inaccessible due to disputes. It quantifies the financial magnitude of the problem.",
+            "formula": "Sum of Invoice Amounts for all Invoices with 'Active Dispute' Status",
+            "unit": "Currency (e.g., USD)",
+            "goal_impact": {
+                "Increase Cash Flow": "Strongly Positive. Decreasing the backlog value means that cash has been successfully unfrozen and collected or is now collectible. It is a direct measure of progress.",
+                "Improve Liquidity": "Positive. Less cash tied up in disputes means more cash is available for operations."
+            },
+            "agent_relevance": [
+                "Dispute Resolution Agent",
+                "Treasury & Cash Agent"
+            ],
+            "levers": [
+                "Dedicate resources to resolving high-value and aging disputes",
+                "Implement strategies to prevent new disputes from entering the backlog",
+                "Offer partial payment options while a dispute is being investigated"
+            ]
+        },
+        {
+            "kpi_id": "DISPUTE_INCIDENCE_RATE",
+            "name": "Dispute Incidence Rate",
+            "description": "Measures the percentage of total invoices issued that end up in a dispute. This is a strategic, preventative KPI. A lower incidence rate means fewer problems are occurring in the first place, leading to smoother cash collection and reflecting the health of the entire quote-to-cash process.",
+            "formula": "(Number of Invoices in Dispute / Total Number of Invoices Issued) * 100",
+            "unit": "Percentage",
+            "goal_impact": {
+                "Increase Cash Flow": "Positive. This is a long-term driver. Lowering the incidence rate prevents cash from being frozen in the first place, leading to a more predictable cash flow over time.",
+                "Increase Process Efficiency": "Strongly Positive. This is a direct measure of operational health and reduces rework."
+            },
+            "agent_relevance": [
+                "Dispute Resolution Agent",
+                "Quote Creation Agent",
+                "Master Data Change Management Agent"
+            ],
+            "levers": [
+                "Analyze root causes of common disputes (e.g., pricing, shipping)",
+                "Provide structured feedback to sales and operations teams",
+                "Improve product data accuracy in the master catalog",
+                "Clarify contract terms and conditions during the sales process"
+            ]
+        },
+        {
+            "kpi_id": "CCR",
+            "name": "Customer Churn Rate",
+            "description": "Measures the percentage of customers who stop using a company's services during a certain period. It is a critical indicator of customer satisfaction, product-market fit, and long-term revenue stability. A lower churn rate is highly desirable as retaining existing customers is significantly cheaper than acquiring new ones.",
+            "formula": "(Number of Customers Lost in Period / Number of Customers at Start of Period) * 100",
+            "unit": "Percentage",
+            "goal_impact": {
+                "Increase Customer Retention": "Very Strongly Positive. This is the direct measure of retention success.",
+                "Increase Revenue Stability": "Strongly Positive. Lower churn leads to more predictable recurring revenue.",
+                "Improve Profitability": "Positive. Reducing churn lowers customer acquisition costs and increases customer lifetime value."
+            },
+            "agent_relevance": [
+                "Q&A Agent (CX - Sales & Service)",
+                "Case Classification Agent (CX - Service)",
+                "Account Planning Agent (CX - Sales)"
+            ],
+            "levers": [
+                "Proactively identify at-risk customers based on usage data",
+                "Improve support ticket resolution time",
+                "Offer loyalty discounts or programs",
+                "Conduct customer satisfaction surveys and act on feedback"
+            ]
+        },
+        {
+            "kpi_id": "ETR",
+            "name": "Employee Turnover Rate",
+            "description": "Measures the rate at which employees leave a company, either voluntarily or involuntarily. It is a key HR metric indicating workforce stability, employee satisfaction, and company culture. A high turnover rate can be costly due to recruitment expenses, training time, and loss of institutional knowledge.",
+            "formula": "(Number of Employees Who Left in Period / Average Number of Employees in Period) * 100",
+            "unit": "Percentage",
+            "goal_impact": {
+                "Improve Employee Retention": "Very Strongly Positive. This is the primary measure of employee retention.",
+                "Reduce Operational Costs": "Positive. Lower turnover reduces costs associated with recruitment, onboarding, and training.",
+                "Increase Team Stability": "Strongly Positive. A stable workforce leads to better team cohesion and productivity."
+            },
+            "agent_relevance": [
+                "HR Service Agent (HR)",
+                "People Analytics Agent (HR)",
+                "Performance Meeting Coach (HR)"
+            ],
+            "levers": [
+                "Analyze exit interview data for common themes",
+                "Improve the employee onboarding experience",
+                "Promote internal career mobility and development opportunities",
+                "Review and adjust compensation and benefits to be competitive"
+            ]
+        },
+        {
+            "kpi_id": "MAVERICK_SPEND",
+            "name": "Maverick Spend (Off-Contract Spend)",
+            "description": "Measures the percentage of a company's total procurement spend that is made outside of negotiated contracts or approved procurement channels. It represents a loss of potential savings and can introduce compliance and supplier risks. Reducing maverick spend is a key goal for mature procurement organizations.",
+            "formula": "(Total Spend Outside Approved Contracts / Total Procurement Spend) * 100",
+            "unit": "Percentage",
+            "goal_impact": {
+                "Reduce Procurement Costs": "Very Strongly Positive. Directing spend to negotiated contracts realizes volume discounts and savings.",
+                "Increase Process Compliance": "Strongly Positive. Ensures that purchases follow established company policies and approval workflows.",
+                "Improve Supplier Relationships": "Positive. Consolidating spend with preferred suppliers strengthens partnerships."
+            },
+            "agent_relevance": [
+                "Expense Report Agent (Spend)",
+                "Buying Agent (Spend)",
+                "Supplier Onboarding Agent (SBN)",
+                "Procurement Agent"
+            ],
+            "levers": [
+                "Improve the user experience of the official procurement portal",
+                "Block or flag purchases from unapproved vendors",
+                "Provide regular training on procurement policies",
+                "Analyze maverick spend to identify gaps in the catalog of contracted suppliers"
+            ]
+        }
+    ]
+}

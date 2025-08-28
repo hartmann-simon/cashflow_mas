@@ -1,0 +1,29 @@
+[
+  {
+    "action_type": "IssueCreditNote",
+    "summary": "Proceeding with credit note as per expert Sarah Miller's guideline to resolve the pricing query for invoice INV-2024-024.",
+    "email_to_customer": {
+      "subject": "Regarding Your Dispute for Invoice INV-2024-024",
+      "body": "Dear Financial Services Group Team,\n\nWe understand you have a query regarding invoice INV-2024-024.  \n\nWe are issuing a credit note for 10% of the invoice value to reflect the Q1-2024 Tech Promo discount on the Risk Management Module. A corrected statement will follow shortly.\n\nIf you have any further questions, please reply to this email or contact our support line at +49 89 654321, referencing your case number INV-2024-024.\n\n---\nBest regards,\nDiana Dispute\nCustomer Account Services\nASAP Corp."
+    },
+    "timestamp": "2025-08-28T21:11:32.542963"
+  },
+  {
+    "action_type": "Monitor",
+    "summary": "Monitoring the situation after issuing a credit note and sending a corrected statement as per expert Sarah Miller's guideline.",
+    "email_to_customer": {
+      "subject": "Regarding Your Dispute for Invoice INV-2024-024",
+      "body": "Dear Financial Services Group Team,\n\nWe understand you have a query regarding invoice INV-2024-024.  We are issuing a credit note for 10% of the invoice value to reflect the Q1-2024 Tech Promo discount on the Risk Management Module. A corrected statement will follow shortly.\n\nIf you have any further questions, please reply to this email or contact our support line at +49 89 654321, referencing your case number INV-2024-024.\n\n---\nBest regards,\nDiana Dispute\nCustomer Account Services\nASAP Corp."
+    },
+    "timestamp": "2025-08-28T22:58:54.767910"
+  },
+  {
+    "action_type": "Monitor",
+    "summary": "Monitoring the situation following the credit note issuance and corrected statement, as per expert Sarah Miller's guideline.",
+    "email_to_customer": {
+      "subject": "Regarding Your Dispute for Invoice INV-2024-024",
+      "body": "Dear Financial Services Group Team,\n\nFollowing up on our previous email regarding your query on invoice INV-2024-024, we have issued a credit note for 10% of the invoice value to reflect the Q1-2024 Tech Promo discount on the Risk Management Module. A corrected statement has also been sent.\n\nWe are monitoring the situation to ensure the issue is resolved.  If you have any further questions, please reply to this email or contact our support line at +49 89 654321, referencing your case number INV-2024-024.\n\n---\nBest regards,\nDiana Dispute\nCustomer Account Services\nASAP Corp."
+    },
+    "timestamp": "2025-08-28T23:10:32.825473"
+  }
+]

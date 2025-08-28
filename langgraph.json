@@ -1,0 +1,11 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "graphs": {
+    "Initiation Cycle ": "orchestration_agent:graph",
+    "Review Cycle": "review_agent:graph"
+  },
+  "env": ".env",
+  "image_distro": "wolfi"
+}

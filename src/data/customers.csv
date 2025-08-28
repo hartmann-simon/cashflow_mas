@@ -1,0 +1,6 @@
+company_id,company_name,importance_level,payment_history_score,relationship_duration_years,industry
+CUST001,TechFlow Solutions Inc,High,9,4.2,Technology
+CUST002,Global Manufacturing Corp,Low,2,3.5,Manufacturing
+CUST003,Healthcare Analytics Ltd,Medium,8,2.1,Healthcare
+CUST004,Financial Services Group,High,4,5.5,Finance
+CUST005,RetailMax Enterprise,High,9,9.8,Retail

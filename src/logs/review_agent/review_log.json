@@ -1,0 +1,23 @@
+{
+  "Dunning Agent": {
+    "evaluation": "Needs Improvement. The target to reduce DSO by -5 days was not met (actual change: -3 days), and the target to reduce CCC by -5 days was also not met (actual change: -3 days).",
+    "next_step_plan": {
+      "kpis": {
+        "DSO": -4,
+        "CCC": -4
+      },
+      "strategy_baseline": "Dunning agent should increase the dunning frequency, keep the tone to be not too aggressive (to have some room for better and worse customer/cases) and keep the payment period lower!"
+    }
+  },
+  "Dispute Resolution Agent": {
+    "evaluation": "Success. The target to reduce DRCT by -6 days was exceeded (actual change: -8 days), and the target to reduce Dispute Backlog Value by -$100,000 was exceeded (actual change: -$153,608). While the DSO target of -5 days was not fully met (actual change: -3 days), the direct impact on DRCT and Dispute Backlog was significant.",
+    "next_step_plan": {
+      "kpis": {
+        "DSO": -4,
+        "DRCT": -7,
+        "DISPUTE_BACKLOG_VALUE": -120000
+      },
+      "strategy_baseline": "Dispute Resolution Agent should keep the current strategy baseline to continue improving the dispute backlog !"
+    }
+  }
+}

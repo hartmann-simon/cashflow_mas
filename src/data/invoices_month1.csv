@@ -1,0 +1,6 @@
+invoice_id,company_id,invoice_amount,invoice_date,due_date,invoice_type,status,days_overdue,dispute_status,dispute_start_date,payment_date,total_sales_period,dunning_level
+INV-2024-012,CUST002,15000,2024-10-01,2024-10-31,Maintenance Fee,Overdue,30,None,,,600000,1
+INV-2024-038,CUST005,14000,2024-12-01,2024-12-31,Seasonal Reporting,Overdue,30,None,,,600000,0
+INV-2024-040,CUST003,22000,2024-11-10,2024-12-10,API Integration,Overdue,60,None,,,600000,2
+INV-2024-024,CUST004,45000,2024-03-15,2024-04-14,Risk Management Module,Overdue,78,"Pricing Query",2024-04-20,,600000,0
+INV-2024-027,CUST004,28000,2024-09-01,2024-09-30,Fraud Detection Add-on,Overdue,92,"Service Not Rendered",2024-10-02,,600000,0

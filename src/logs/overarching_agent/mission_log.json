@@ -1,0 +1,20 @@
+{
+  "financial_goal": "Double the free cashflow until next Year",
+  "final_plan": {
+    "Dunning Agent": {
+      "kpis": {
+        "DSO": -8,
+        "CCC": -8
+      },
+      "strategy_baseline": "To significantly accelerate cash collection, the Dunning Agent will increase the frequency of reminder emails for invoices overdue by more than 30 days to twice weekly. The communication tone will be adjusted to be firm but polite for the initial reminders, escalating to more assertive for invoices over 60 days overdue."
+    },
+    "Dispute Resolution Agent": {
+      "kpis": {
+        "DSO": -3,
+        "DRCT": -7,
+        "DISPUTE_BACKLOG_VALUE": -320842
+      },
+      "strategy_baseline": "To unfreeze significant amounts of cash, the Dispute Resolution Agent will prioritize the resolution of disputes based on invoice value, focusing first on high-value disputes (e.g., over $50,000). The agent will also implement automated triage for common dispute types to establish clear, faster resolution paths and improve internal communication channels to expedite information gathering."
+    }
+  }
+}
